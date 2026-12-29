@@ -40,7 +40,3 @@ This project implements a 2-Bit Carry Select Adder using Verilog HDL.
 ## Author
 HARIKRISHNAN R
 ECE 
-
-Batch – 12
-
-Bannari Amman Institute of Technology
