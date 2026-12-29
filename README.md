@@ -14,9 +14,7 @@ This project implements a 2-Bit Carry Select Adder using Verilog HDL.
 
 ## Circuit Diagram
 
-<p align="center">
-  <img src="carry_select_adder_image.png" width="800">
-</p>
+![2-Bit Carry Select Adder Circuit Diagram](circuit_diagram.jpg)
 
 ## Tools Used
 - Verilog HDL
