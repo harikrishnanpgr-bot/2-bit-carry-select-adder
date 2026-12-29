@@ -12,6 +12,10 @@ This project implements a 2-Bit Carry Select Adder using Verilog HDL.
 3. The selected carry output is passed to the next stage.
 4. This reduces carry propagation delay and increases addition speed.
 
+## Circuit Diagram
+
+
+
 ## Tools Used
 - Verilog HDL
 - Xilinx Vivado / EDA Playground
