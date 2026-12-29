@@ -1,0 +1,21 @@
+module carry_select_adder_tb;
+
+	reg [1:0] A, B;
+	reg Cin;
+	wire [1:0] Sum;
+	wire Cout;
+
+  	carry_select_adder dut (A, B, Cin, Sum, Cout);
+
+initial begin
+  
+  $monitor("A=%b , B=%b , Cin=%b || Sum=%b | Cout=%b",A,B,Cin,Sum,Cout);
+  
+        A = 2'b00; B = 2'b00; Cin = 0;
+    #10 A = 2'b10; B = 2'b10; Cin = 0;
+    #10 A = 2'b00; B = 2'b00; Cin = 1;
+    #10 A = 2'b11; B = 2'b11; Cin = 0;
+    #10 A = 2'b11; B = 2'b11; Cin = 1;   
+    #20 $finish;    
+end
+endmodule
